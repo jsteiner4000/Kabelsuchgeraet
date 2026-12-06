@@ -13,9 +13,9 @@ Lock-in-Auswertung.
 
 ## Stand
 
-**Phase 3 von 8:** Mini-Test mit den endgültigen Teilen. Julius hat am 13.10.2026 die Variante „Einfach“
-freigegeben (E-034 bis E-042), mit Display in beiden Geräten und Aufbau auf Lochraster. Jetzt werden die Teile
-für einen Satz bestellt, auf dem Steckbrett getestet und danach auf die Lochrasterplatine übernommen.
+**Neuausrichtung, wartet auf Entscheidung:** Julius möchte ein Gerät auf Profi-Niveau (weite Kabelstrecken,
+universell, langlebig, Profi-Look). Vorschlag: [`docs/variante-profi.md`](docs/variante-profi.md) (E-045, ca.
+110–145 € pro Satz). Bis zur Entscheidung gilt die Variante „Einfach“ (E-034); bitte noch nichts bestellen.
 
 ## Dokumente
 
@@ -25,6 +25,7 @@ für einen Satz bestellt, auf dem Steckbrett getestet und danach auf die Lochras
 | [`docs/konzept.md`](docs/konzept.md) | Wie es funktioniert: Physik, Einspeisemodi, Signal, Auswertung, Varianten, Reichweiten, Budget | <https://claude.ai/artifact/VZtH7KZhMHQYaksFrRsrAv> |
 | [`docs/machbarkeitstest.md`](docs/machbarkeitstest.md) | Mini-Test: Einkaufsliste, Steckbrett-Aufbau, Spule wickeln, Software, Messprogramm M1–M8 | <https://claude.ai/artifact/EqZmsoxrUWFYdXUHB5X285> |
 | [`docs/messprotokoll-phase3.md`](docs/messprotokoll-phase3.md) | Messprotokoll zum Ausfüllen | |
+| [`docs/variante-profi.md`](docs/variante-profi.md) | Vorschlag Variante „Profi“: Ziele, Aufbau, Reichweite, Kosten, offene Entscheidungen | |
 | [`docs/variante-einfach.md`](docs/variante-einfach.md) | Variante „Einfach“: was bleibt, was fliegt, Kosten (freigegeben) | |
 | [`docs/platine-oder-lochraster.md`](docs/platine-oder-lochraster.md) | KiCad-Entwurf der Platinen, Vergleich mit Lochraster, Empfehlung | <https://claude.ai/artifact/UjBC8Tjy9ur99xCQnq3SMG> |
 | [`docs/entscheidungen.md`](docs/entscheidungen.md) | Jede Entscheidung mit Begründung | |

@@ -371,3 +371,15 @@ Spulen bestätigt.
 - **Unsicher:** Pinbelegung und Reihenabstand des ESP32-S3 SuperMini sowie die inneren/äußeren Reihen des S2 mini
   sind im Netz nicht einheitlich beschrieben; vor der Bestellung am echten Modul nachmessen.
 
+### E-045 Variante „Profi“
+- **Datum:** 06.12.2026 · **Status:** vorgeschlagen, wartet auf Julius' Entscheidung (würde E-034, E-042 und
+  E-044 ablösen)
+- **Anlass:** Julius möchte ein Gerät, das technisch sauber ist, lange hält, wie ein Profigerät aussieht, weite
+  Kabelstrecken schafft und möglichst universell ist.
+- **Inhalt (Kurzfassung):** Sender mit 24-bit-D/A, drei Frequenzsätzen, Leistungs-OPV-Brücke bis 25 V eff und
+  ca. 150 mA mit Stromregelung, Lastbild, Ausgangsrelais und Fremdspannungsprüfung, 4-mm-Sicherheitsbuchsen.
+  Handgerät mit drei Spulen (Spitze, Null/Links-Rechts, Tiefe und Strom), vier Kanälen mit 24 bit, Zubehörbuchse
+  für Empfängerzange und Aderspitze. Gefertigte Platinen mit bedrahteten Teilen und Modulen, Gehäuse mit
+  TPU-Schutz. Ca. 110–145 € pro Satz. Details: [`variante-profi.md`](variante-profi.md).
+- **Offen:** P-1 Budget, P-2 Akku oder AA, P-3 Zubehör, P-4 Bauweise, P-5 Display.
+
