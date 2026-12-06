@@ -383,3 +383,13 @@ Spulen bestätigt.
   TPU-Schutz. Ca. 110–145 € pro Satz. Details: [`variante-profi.md`](variante-profi.md).
 - **Offen:** P-1 Budget, P-2 Akku oder AA, P-3 Zubehör, P-4 Bauweise, P-5 Display.
 
+### E-046 Kein eigener Machbarkeitstest, direkt das fertige Gerät
+- **Datum:** 06.12.2026 · **Status:** beschlossen (Vorgabe von Julius, ersetzt E-041 und E-06 im Lastenheft)
+- **Inhalt:** Kein Steckbrett-Test. Es werden direkt die endgültigen Platinen entworfen und aufgebaut.
+- **Wie das Risiko trotzdem klein bleibt:** nur erprobte Schaltungsteile und Bausteine; Simulation der Analogteile
+  und der Firmware auf dem PC vor der Bestellung; großzügige Reserven bei Spannung, Strom und Wärme;
+  Messpunkte, Lötbrücken für Varianten und Ersatz-Bauplätze auf der Platine; eine Selbsttest-Funktion in der
+  Firmware; Modulbelegung wird beim Eintreffen der Module geprüft, bevor die Platinen bestellt werden.
+- **Grenze:** Beim ersten Aufbau können kleine Korrekturen nötig sein (Bauteilwert, Drahtbrücke). Die Platine wird
+  so entworfen, dass das ohne Neubestellung geht.
+
